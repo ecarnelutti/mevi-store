@@ -95,7 +95,7 @@
    Para VOLTAR: apague o nome da lista.
    Ex.: var PAUSADOS = ["Delilah Blanc"];
    O nome deve ser igual ao que aparece no card (maiusculas/minusculas nao importam). */
-var PAUSADOS = ["Delilah Blanc", "Queen of Arabia", "Club de Nuit Intense Man", "Liquid Brun", "Vulcan Feu", "Attar Al Wesal", "Fakhar Rose", "Bade'e Al Oud (Oud for Glory)", "Pisa", "Pacific Aura"];
+var PAUSADOS = ["Delilah Blanc", "Queen of Arabia", "Club de Nuit Intense Man", "Liquid Brun", "Vulcan Feu", "Attar Al Wesal", "Fakhar Rose", "Bade'e Al Oud (Oud for Glory)", "Pisa", "Pacific Aura", "Fakhar Men (Black)"];
 /* ============================= */
 function _norm(s){return (s||"").trim().toLowerCase();}
 function _pausado(c){var el=c.querySelector(".name");return !!(el && PAUSADOS.map(_norm).indexOf(_norm(el.textContent))!==-1);}
